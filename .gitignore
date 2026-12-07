@@ -1,0 +1,9 @@
+# 本地密钥，绝不提交
+api_key.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 定时任务运行日志
+logs/
